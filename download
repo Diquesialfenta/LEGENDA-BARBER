@@ -1,0 +1,50 @@
+/**
+ * @license
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+export type ServiceType = 'corte' | 'teñido' | 'ondulación';
+
+export interface Service {
+  id: string;
+  name: string;
+  category: ServiceType;
+  price: number;
+  description: string;
+  duration: string;
+  details: string[];
+  image: string;
+}
+
+export interface Barber {
+  id: string;
+  name: string;
+  role: string;
+  rating: number;
+  experience: string;
+  avatar: string;
+  specialty: string;
+  bio: string;
+  skills: { name: string; level: number }[];
+}
+
+export interface Booking {
+  id: string;
+  serviceId: string;
+  barberId: string;
+  date: string;
+  time: string;
+  customerName: string;
+  customerPhone: string;
+  notes?: string;
+}
+
+export interface Testimonial {
+  id: string;
+  name: string;
+  rating: number;
+  date: string;
+  avatar: string;
+  comment: string;
+  serviceType: string;
+}

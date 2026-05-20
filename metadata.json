@@ -1,0 +1,6 @@
+{
+  "name": "Legend’s Barbería Vip",
+  "description": "Sitio web oficial de Legend’s Barbería Vip - Creamos leyendas no solo cortes. Estilo, precisión y actitud.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
